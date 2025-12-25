@@ -1,0 +1,142 @@
+// Export pages
+export '/pages/quiz/authentification/home_page/home_page_widget.dart'
+    show HomePageWidget;
+export '/pages/internship/student/internship_list_screen/internship_list_screen_widget.dart'
+    show InternshipListScreenWidget;
+export '/pages/internship/teacher/add_internship/add_internship_widget.dart'
+    show AddInternshipWidget;
+export '/pages/quiz/authentification/sign_up/sign_up_widget.dart'
+    show SignUpWidget;
+export '/pages/quizz/quizz_widget.dart' show QuizzWidget;
+export '/pages/internship/student/internership_details/internership_details_widget.dart'
+    show InternershipDetailsWidget;
+export '/pages/quiz/quiz/quiz_widget.dart' show QuizWidget;
+export '/pages/courses/add_courses/add_courses_widget.dart'
+    show AddCoursesWidget;
+export '/pages/courses/edit_course_page/edit_course_page_widget.dart'
+    show EditCoursePageWidget;
+export '/pages/courses/courses_view/courses_view_widget.dart'
+    show CoursesViewWidget;
+export '/pages/courses/course_details_page/course_details_page_widget.dart'
+    show CourseDetailsPageWidget;
+export '/pages/internship/student/student_interface_list/student_interface_list_widget.dart'
+    show StudentInterfaceListWidget;
+export '/pages/internship/student/apply_internership_student/apply_internership_student_widget.dart'
+    show ApplyInternershipStudentWidget;
+export '/pages/internship/student/application_student/application_student_widget.dart'
+    show ApplicationStudentWidget;
+export '/pages/internship/teacher/internership_teacher/internership_teacher_widget.dart'
+    show InternershipTeacherWidget;
+export '/pages/courses/instructorlist/instructorlist_widget.dart'
+    show InstructorlistWidget;
+export '/pages/training/create/create_widget.dart' show CreateWidget;
+export '/pages/quiz/student_interfaces/quiz_lists/quiz_lists_widget.dart'
+    show QuizListsWidget;
+export '/pages/quiz/student_interfaces/quiz_taking/quiz_taking_widget.dart'
+    show QuizTakingWidget;
+export '/pages/quiz/student_interfaces/quiz_results/quiz_results_widget.dart'
+    show QuizResultsWidget;
+export '/pages/list_submissions/list_submissions_widget.dart'
+    show ListSubmissionsWidget;
+export '/pages/quiz/admin/questions_quizz/questions_quizz_widget.dart'
+    show QuestionsQuizzWidget;
+export '/pages/quiz/admin/add_question/add_question_widget.dart'
+    show AddQuestionWidget;
+export '/pages/quiz/creation_quizz/creation_quizz_widget.dart'
+    show CreationQuizzWidget;
+export '/pages/forum_discussions/add_post_forum/add_post_forum_widget.dart'
+    show AddPostForumWidget;
+export '/pages/internship/teacher/edit_internship/edit_internship_widget.dart'
+    show EditInternshipWidget;
+export '/pages/forum_discussions/add_post_private_group/add_post_private_group_widget.dart'
+    show AddPostPrivateGroupWidget;
+export '/pages/quiz/admin/edit_quizz/edit_quizz_widget.dart'
+    show EditQuizzWidget;
+export '/pages/forum_discussions/update_post_forum/update_post_forum_widget.dart'
+    show UpdatePostForumWidget;
+export '/pages/forum_discussions/comments/comments_widget.dart'
+    show CommentsWidget;
+export '/pages/internship/student/application_details/application_details_widget.dart'
+    show ApplicationDetailsWidget;
+export '/pages/internship/student/editapplication/editapplication_widget.dart'
+    show EditapplicationWidget;
+export '/pages/internship/teacher/all_application_teacher/all_application_teacher_widget.dart'
+    show AllApplicationTeacherWidget;
+export '/pages/internship/teacher/teacherapplicationdetails/teacherapplicationdetails_widget.dart'
+    show TeacherapplicationdetailsWidget;
+export '/pages/quiz/home/home_widget.dart' show HomeWidget;
+export '/pages/my_submissions/my_submissions_widget.dart'
+    show MySubmissionsWidget;
+export '/pages/training/update/update_widget.dart' show UpdateWidget;
+export '/pages/forum_discussions/private_group_copy/private_group_copy_widget.dart'
+    show PrivateGroupCopyWidget;
+export '/pages/forum_discussions/update_post_group/update_post_group_widget.dart'
+    show UpdatePostGroupWidget;
+export '/planification/planning_calendarview/planning_calendarview_widget.dart'
+    show PlanningCalendarviewWidget;
+export '/pages/courses/saved_courses/saved_courses_widget.dart'
+    show SavedCoursesWidget;
+export '/createtest/createtest_widget.dart' show CreatetestWidget;
+export '/logintest/logintest_widget.dart' show LogintestWidget;
+export '/pages/forum_discussions/public_forum/public_forum_widget.dart'
+    show PublicForumWidget;
+export '/pages/forum_discussions/public_forum_copy_copy_copy_copy/public_forum_copy_copy_copy_copy_widget.dart'
+    show PublicForumCopyCopyCopyCopyWidget;
+export '/pages/forum_discussions/public_forum_copy/public_forum_copy_widget.dart'
+    show PublicForumCopyWidget;
+export '/pages/add_post_forum_copy/add_post_forum_copy_widget.dart'
+    show AddPostForumCopyWidget;
+export '/pages/forum_discussions/allgroups/allgroups_widget.dart'
+    show AllgroupsWidget;
+export '/pages/forum_discussions/create_group/create_group_widget.dart'
+    show CreateGroupWidget;
+export '/pages/forum_discussions/groupmembers/groupmembers_widget.dart'
+    show GroupmembersWidget;
+export '/planification/add_planning/add_planning_widget.dart'
+    show AddPlanningWidget;
+export '/planification/edit_planning/edit_planning_widget.dart'
+    show EditPlanningWidget;
+export '/pages/quiz/student_interfaces/quizztake/quizztake_widget.dart'
+    show QuizztakeWidget;
+export '/pages/internship/internership_details_teacher/internership_details_teacher_widget.dart'
+    show InternershipDetailsTeacherWidget;
+export '/pages/forum_discussions/public_forum_copy2/public_forum_copy2_widget.dart'
+    show PublicForumCopy2Widget;
+export '/pages/internship/student/chatbot/chatbot_widget.dart'
+    show ChatbotWidget;
+export '/pages/forum_discussions/sharepage/sharepage_widget.dart'
+    show SharepageWidget;
+export '/pages/forum_discussions/interface_chats/interface_chats_widget.dart'
+    show InterfaceChatsWidget;
+export '/pages/forum_discussions/private_chat/private_chat_widget.dart'
+    show PrivateChatWidget;
+export '/pages/quiz/student_interfaces/api_quiz_page/api_quiz_page_widget.dart'
+    show ApiQuizPageWidget;
+export '/pages/internship/student/notification_student/notification_student_widget.dart'
+    show NotificationStudentWidget;
+export '/pages/quiz/student_interfaces/quiz_results_copy/quiz_results_copy_widget.dart'
+    show QuizResultsCopyWidget;
+export '/pages/courses/contact_instructor/contact_instructor_widget.dart'
+    show ContactInstructorWidget;
+export '/pages/forum_discussions/interface_chats_copy/interface_chats_copy_widget.dart'
+    show InterfaceChatsCopyWidget;
+export '/planification/detail_planning/detail_planning_widget.dart'
+    show DetailPlanningWidget;
+export '/pages/forum_discussions/public_forum_copy3/public_forum_copy3_widget.dart'
+    show PublicForumCopy3Widget;
+export '/home_page_student/home_page_student_widget.dart'
+    show HomePageStudentWidget;
+export '/home_page_professor/home_page_professor_widget.dart'
+    show HomePageProfessorWidget;
+export '/pages/quiz/admin/questions_quizz_copy/questions_quizz_copy_widget.dart'
+    show QuestionsQuizzCopyWidget;
+export '/pages/forum_discussions/list_likes/list_likes_widget.dart'
+    show ListLikesWidget;
+export '/pages/training/task_details/task_details_widget.dart'
+    show TaskDetailsWidget;
+export '/pages/task_list/task_list_widget.dart' show TaskListWidget;
+export '/pages/training/all_tasks/all_tasks_widget.dart' show AllTasksWidget;
+export '/pages/training/submision_list/submision_list_widget.dart'
+    show SubmisionListWidget;
+export '/pages/training/create_task/create_task_widget.dart'
+    show CreateTaskWidget;

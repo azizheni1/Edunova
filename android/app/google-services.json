@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "773197245650",
+    "project_id": "edu-nova-8n2dd8",
+    "storage_bucket": "edu-nova-8n2dd8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:773197245650:android:994e198b619089c2d1910b",
+        "android_client_info": {
+          "package_name": "com.mycompany.edunova"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBn2rnD_yLcXQRwjikoUGs5uIUahPGycvE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

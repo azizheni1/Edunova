@@ -1,0 +1,57 @@
+import '/flutter_flow/flutter_flow_util.dart';
+import '/index.dart';
+import 'home_page_widget.dart' show HomePageWidget;
+import 'package:flutter/material.dart';
+
+class HomePageModel extends FlutterFlowModel<HomePageWidget> {
+  ///  State fields for stateful widgets in this page.
+
+  final formKey = GlobalKey<FormState>();
+  // State field(s) for Password widget.
+  FocusNode? passwordFocusNode;
+  TextEditingController? passwordTextController;
+  late bool passwordVisibility;
+  String? Function(BuildContext, String?)? passwordTextControllerValidator;
+  String? _passwordTextControllerValidator(BuildContext context, String? val) {
+    if (val == null || val.isEmpty) {
+      return 'Password is required';
+    }
+
+    if (val.length < 8) {
+      return '8 Characters requierd';
+    }
+
+    return null;
+  }
+
+  // State field(s) for Email widget.
+  FocusNode? emailFocusNode;
+  TextEditingController? emailTextController;
+  String? Function(BuildContext, String?)? emailTextControllerValidator;
+  String? _emailTextControllerValidator(BuildContext context, String? val) {
+    if (val == null || val.isEmpty) {
+      return 'Email is required';
+    }
+
+    if (!RegExp(kTextValidatorEmailRegex).hasMatch(val)) {
+      return 'Has to be a valid email address.';
+    }
+    return null;
+  }
+
+  @override
+  void initState(BuildContext context) {
+    passwordVisibility = false;
+    passwordTextControllerValidator = _passwordTextControllerValidator;
+    emailTextControllerValidator = _emailTextControllerValidator;
+  }
+
+  @override
+  void dispose() {
+    passwordFocusNode?.dispose();
+    passwordTextController?.dispose();
+
+    emailFocusNode?.dispose();
+    emailTextController?.dispose();
+  }
+}
